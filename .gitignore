@@ -1,0 +1,6 @@
+# Build outputs
+/build/
+/dist/
+
+# Personal MPLAB X settings
+/nbproject/private/
